@@ -29,4 +29,4 @@ Requires a systemd-based distro.
 Run as a regular user; you will be prompted once for your password:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/<USER>/<REPO>/main/patch.sh | sudo -k -p "Enter sudo password: " bash
+curl -fsSL https://raw.githubusercontent.com/unfair-advantage/vivobook-wakeup-fix/main/patch.sh | sudo -k -p "Enter sudo password: " bash
