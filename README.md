@@ -21,7 +21,7 @@ Tested on:
 - Fedora
 - Arch Linux
 
-Requires a systemd-based distro.
+Requires a systemd-based distro. (note: if you don't know what systemd is, your system is probably compatible)
 
 ## Usage (one-liner)
 <a name="usage-one-liner"></a>
